@@ -2,7 +2,9 @@
 
 ## Edit the page
 
-The complete branch site lives in `index.html`. Edit its project entries,
+The complete branch site lives in `index.html`, with the privacy and cookie
+policy in `privacy.html`. Update the policy before the site stores data or loads
+anything from another host. Edit its project entries,
 descriptions, availability labels and links directly. There is no content API
 or generator. Automatic logo scrolling uses native JavaScript.
 
